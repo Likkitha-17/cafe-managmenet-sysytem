@@ -1,0 +1,14 @@
+timestamp,items,total,payment
+2025-09-18 10:15:44,"{'Espresso': {'qty': 1, 'price': 60, 'total': 60}, 'Cappuccino': {'qty': 1, 'price': 100, 'total': 100}, 'Latte': {'qty': 1, 'price': 120, 'total': 120}, 'Masala Tea': {'qty': 1, 'price': 40, 'total': 40}, 'Sandwich': {'qty': 1, 'price': 80, 'total': 80}, 'Croissant': {'qty': 1, 'price': 90, 'total': 90}, 'Muffin': {'qty': 1, 'price': 70, 'total': 70}}",588.0,Cash
+2025-09-18 10:44:39,"{'Green Tea': {'qty': 1, 'price': 50, 'total': 50}, 'Sandwich': {'qty': 1, 'price': 80, 'total': 80}}",136.5,Card
+2025-09-18 10:44:46,"{'Green Tea': {'qty': 1, 'price': 50, 'total': 50}, 'Sandwich': {'qty': 1, 'price': 80, 'total': 80}}",136.5,Cash
+2025-09-18 10:44:51,"{'Green Tea': {'qty': 1, 'price': 50, 'total': 50}, 'Sandwich': {'qty': 1, 'price': 80, 'total': 80}}",136.5,UPI
+2025-09-18 10:45:08,"{'Latte': {'qty': 1, 'price': 120, 'total': 120}, 'Masala Tea': {'qty': 1, 'price': 40, 'total': 40}, 'Green Tea': {'qty': 1, 'price': 50, 'total': 50}, 'Sandwich': {'qty': 1, 'price': 80, 'total': 80}}",304.5,UPI
+2025-09-18 11:16:06,"{'Espresso': {'qty': 1, 'price': 60, 'total': 60}}",63.0,Cash
+2025-09-18 11:20:45,"{'Espresso': {'qty': 2, 'price': 60, 'total': 120}}",124.2,Cash
+2025-09-18 11:21:53,"{'Espresso': {'qty': 5, 'price': 60, 'total': 300}}",310.5,Cash
+2025-09-18 11:49:34,"{'Masala Tea': {'qty': 5, 'price': 40, 'total': 200}}",207.0,Cash
+2025-09-18 11:49:35,"{'Masala Tea': {'qty': 5, 'price': 40, 'total': 200}}",207.0,Cash
+2025-09-22 09:54:41,"{'Cappuccino': {'qty': 1, 'price': 100, 'total': 100}, 'Latte': {'qty': 1, 'price': 120, 'total': 120}, 'Croissant': {'qty': 1, 'price': 90, 'total': 90}, 'Muffin': {'qty': 1, 'price': 70, 'total': 70}}",393.3,Card
+2025-09-22 09:58:56,"{'Espresso': {'qty': 1, 'price': 60, 'total': 60}}",60.0,Cash
+2025-09-22 10:05:32,"{'Espresso': {'qty': 1, 'price': 60, 'total': 60}, 'Masala Tea': {'qty': 1, 'price': 40, 'total': 40}, 'Sandwich': {'qty': 1, 'price': 80, 'total': 80}, 'Croissant': {'qty': 1, 'price': 90, 'total': 90}}",275.95,Cash
